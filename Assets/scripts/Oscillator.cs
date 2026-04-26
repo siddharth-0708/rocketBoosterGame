@@ -9,6 +9,7 @@ public class Oscillator : MonoBehaviour
     float movementFactor;
     void Start()
     {
+        //
         startPosition = transform.position;
         endPosition = startPosition + movementVector;
     }
